@@ -1,8 +1,8 @@
 {
-  "generado": "2026-11-23T15:39:16Z",
+  "generado": "2026-11-30T16:32:01Z",
   "fuente": "PubMed E-utilities",
-  "ventana_reciente": "2025/11/23 a 2026/11/23",
-  "ventana_previa": "2024/11/23 a 2025/11/22",
+  "ventana_reciente": "2025/11/30 a 2026/11/30",
+  "ventana_previa": "2024/11/30 a 2025/11/29",
   "nota": "Crecimiento de publicaciones ultimos 12 meses vs 12 previos. Candidatos a evaluar, no anadidos automaticamente. La promocion a tratamiento requiere contenido clinico curado.",
   "candidatos": [
     {
@@ -16,17 +16,17 @@
     {
       "etiqueta": "Skinbooster",
       "query": "skin booster OR (injectable hyaluronic acid hydration)",
-      "pubs_ultimos_12m": 123,
-      "pubs_12m_previos": 78,
-      "crecimiento_pct": 57.7,
+      "pubs_ultimos_12m": 128,
+      "pubs_12m_previos": 79,
+      "crecimiento_pct": 62.0,
       "ya_en_observatorio": false
     },
     {
       "etiqueta": "Polinucleotidos / salmon DNA",
       "query": "polynucleotide AND (skin OR rejuvenation OR aesthetic)",
-      "pubs_ultimos_12m": 131,
-      "pubs_12m_previos": 89,
-      "crecimiento_pct": 47.2,
+      "pubs_ultimos_12m": 133,
+      "pubs_12m_previos": 90,
+      "crecimiento_pct": 47.8,
       "ya_en_observatorio": false
     },
     {
@@ -40,25 +40,25 @@
     {
       "etiqueta": "Bioregeneracion con PDRN",
       "query": "PDRN AND (skin OR aesthetic OR wound)",
-      "pubs_ultimos_12m": 44,
-      "pubs_12m_previos": 32,
-      "crecimiento_pct": 37.5,
+      "pubs_ultimos_12m": 46,
+      "pubs_12m_previos": 33,
+      "crecimiento_pct": 39.4,
       "ya_en_observatorio": false
     },
     {
       "etiqueta": "RF microagujas",
       "query": "microneedling radiofrequency OR fractional radiofrequency",
       "pubs_ultimos_12m": 123,
-      "pubs_12m_previos": 102,
-      "crecimiento_pct": 20.6,
+      "pubs_12m_previos": 103,
+      "crecimiento_pct": 19.4,
       "ya_en_observatorio": false
     },
     {
-      "etiqueta": "Toxina liquida / topica",
-      "query": "topical botulinum toxin OR liquid botulinum toxin",
-      "pubs_ultimos_12m": 74,
-      "pubs_12m_previos": 66,
-      "crecimiento_pct": 12.1,
+      "etiqueta": "Exosomas en estetica",
+      "query": "exosome AND (skin OR aesthetic OR rejuvenation OR alopecia)",
+      "pubs_ultimos_12m": 496,
+      "pubs_12m_previos": 448,
+      "crecimiento_pct": 10.7,
       "ya_en_observatorio": false
     },
     {
@@ -70,51 +70,43 @@
       "ya_en_observatorio": false
     },
     {
-      "etiqueta": "Exosomas en estetica",
-      "query": "exosome AND (skin OR aesthetic OR rejuvenation OR alopecia)",
-      "pubs_ultimos_12m": 486,
-      "pubs_12m_previos": 448,
-      "crecimiento_pct": 8.5,
-      "ya_en_observatorio": false
-    },
-    {
       "etiqueta": "Endolift / laser endodermico",
       "query": "endolift OR endolaser OR (subdermal diode laser skin laxity)",
-      "pubs_ultimos_12m": 51,
-      "pubs_12m_previos": 48,
-      "crecimiento_pct": 6.2,
+      "pubs_ultimos_12m": 52,
+      "pubs_12m_previos": 47,
+      "crecimiento_pct": 10.6,
       "ya_en_observatorio": true
+    },
+    {
+      "etiqueta": "Toxina liquida / topica",
+      "query": "topical botulinum toxin OR liquid botulinum toxin",
+      "pubs_ultimos_12m": 74,
+      "pubs_12m_previos": 67,
+      "crecimiento_pct": 10.4,
+      "ya_en_observatorio": false
     },
     {
       "etiqueta": "Bioestimuladores PCL",
       "query": "polycaprolactone AND (collagen OR aesthetic OR skin)",
-      "pubs_ultimos_12m": 245,
-      "pubs_12m_previos": 237,
-      "crecimiento_pct": 3.4,
-      "ya_en_observatorio": false
-    },
-    {
-      "etiqueta": "Regeneracion capilar PRP",
-      "query": "platelet-rich plasma AND (hair OR alopecia)",
-      "pubs_ultimos_12m": 83,
-      "pubs_12m_previos": 85,
-      "crecimiento_pct": -2.4,
-      "ya_en_observatorio": false
-    },
-    {
-      "etiqueta": "Vaser / lipo ultrasonica",
-      "query": "vaser OR ultrasound-assisted liposuction",
-      "pubs_ultimos_12m": 28,
-      "pubs_12m_previos": 29,
-      "crecimiento_pct": -3.4,
+      "pubs_ultimos_12m": 247,
+      "pubs_12m_previos": 239,
+      "crecimiento_pct": 3.3,
       "ya_en_observatorio": false
     },
     {
       "etiqueta": "Colageno inyectable recombinante",
       "query": "recombinant collagen injectable skin",
       "pubs_ultimos_12m": 15,
-      "pubs_12m_previos": 16,
-      "crecimiento_pct": -6.2,
+      "pubs_12m_previos": 15,
+      "crecimiento_pct": 0.0,
+      "ya_en_observatorio": false
+    },
+    {
+      "etiqueta": "Regeneracion capilar PRP",
+      "query": "platelet-rich plasma AND (hair OR alopecia)",
+      "pubs_ultimos_12m": 82,
+      "pubs_12m_previos": 87,
+      "crecimiento_pct": -5.7,
       "ya_en_observatorio": false
     },
     {
@@ -126,11 +118,19 @@
       "ya_en_observatorio": false
     },
     {
+      "etiqueta": "Vaser / lipo ultrasonica",
+      "query": "vaser OR ultrasound-assisted liposuction",
+      "pubs_ultimos_12m": 27,
+      "pubs_12m_previos": 31,
+      "crecimiento_pct": -12.9,
+      "ya_en_observatorio": false
+    },
+    {
       "etiqueta": "Fototerapia LED",
       "query": "LED phototherapy skin OR photobiomodulation skin",
-      "pubs_ultimos_12m": 208,
+      "pubs_ultimos_12m": 218,
       "pubs_12m_previos": 264,
-      "crecimiento_pct": -21.2,
+      "crecimiento_pct": -17.4,
       "ya_en_observatorio": false
     },
     {
@@ -144,17 +144,17 @@
     {
       "etiqueta": "Rinomodelacion no quirurgica",
       "query": "non-surgical rhinoplasty OR liquid rhinoplasty",
-      "pubs_ultimos_12m": 15,
+      "pubs_ultimos_12m": 16,
       "pubs_12m_previos": 28,
-      "crecimiento_pct": -46.4,
+      "crecimiento_pct": -42.9,
       "ya_en_observatorio": true
     },
     {
       "etiqueta": "Acido deoxicolico papada",
       "query": "deoxycholic acid submental fat",
-      "pubs_ultimos_12m": 6,
-      "pubs_12m_previos": 10,
-      "crecimiento_pct": -40.0,
+      "pubs_ultimos_12m": 7,
+      "pubs_12m_previos": 11,
+      "crecimiento_pct": -36.4,
       "ya_en_observatorio": true
     },
     {

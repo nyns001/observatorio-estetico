@@ -1,64 +1,113 @@
 {
-  "generado": "2026-11-23T15:46:02Z",
+  "generado": "2026-11-30T16:38:41Z",
   "aviso": "Verificacion de marcado CE. EUDAMED esta incompleto (despliegue por fases): la ausencia de un producto no implica que carezca de marcado CE. Confirmar siempre con la documentacion del fabricante.",
   "por_marca": {
     "Azzalure": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Belkyra": {
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -69,52 +118,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -125,52 +174,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -178,10 +227,59 @@
       "fuente": "EUDAMED - buscador publico"
     },
     "Botox": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Cellactor": {
@@ -199,10 +297,59 @@
       "fuente": "EUDAMED - buscador publico"
     },
     "CoolSculpting": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Cooltech": {
@@ -213,76 +360,223 @@
       "fuente": "EUDAMED - buscador publico"
     },
     "Ellanse": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Emsculpt": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Emsculpt Neo": {
-      "encontrados_eudamed": 0,
-      "dispositivos": [],
-      "estado": "a verificar por experto",
-      "detalle": "No aparece en EUDAMED. Puede seguir teniendo marcado CE: confirmar con la Declaracion de Conformidad del fabricante.",
+      "encontrados_eudamed": 8,
+      "dispositivos": [
+        {
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "ARSBLMU-TCH4"
+        },
+        {
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
+          "fabricante": "SAHIROUN (PVT) LTD.",
+          "clase_riesgo": "Clase I",
+          "referencia": "SHD 45001"
+        },
+        {
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
+          "clase_riesgo": "Clase I",
+          "referencia": "MXF55R-30"
+        },
+        {
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
+        }
+      ],
+      "estado": "verificacion parcial - EUDAMED",
+      "detalle": "",
       "fuente": "EUDAMED - buscador publico"
     },
     "Endolift": {
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -293,52 +587,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -349,52 +643,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -405,52 +699,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -461,52 +755,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -517,52 +811,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -573,52 +867,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
@@ -629,52 +923,52 @@
       "encontrados_eudamed": 8,
       "dispositivos": [
         {
-          "nombre_comercial": "SURGISPON®",
-          "fabricante": "Aegis Lifesciences Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "SSP-70.10"
-        },
-        {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "",
+          "fabricante": "Terrats Medical S.L.",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-230-20-B1"
+          "referencia": "ARSBLMU-TCH4"
         },
         {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Small, 3.5V LED, Rechargeable Battery (Included) Satin, Brass",
+          "nombre_comercial": "Measured Volume Set/Burette Set (Standard) - 110 ml",
+          "fabricante": "Mais India Medical Devices Pvt. Ltd.",
+          "clase_riesgo": "Clase IIA",
+          "referencia": "MI/CA/01-000-E"
+        },
+        {
+          "nombre_comercial": "Otoscope Set OMNI 3000 Standard, WSB, Black Color, Soft pouch",
           "fabricante": "SAHIROUN (PVT) LTD.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59735"
+          "referencia": "SHD 45001"
         },
         {
-          "nombre_comercial": "Medical Gas Outlet",
-          "fabricante": "Pacific Hospital Supply Co., Ltd.",
-          "clase_riesgo": "Clase IIB",
-          "referencia": "082-001303-00"
-        },
-        {
-          "nombre_comercial": "Mericron XL™ Polyester Surgical Suture U.S.P. ",
-          "fabricante": "Meril Endo Surgery Pvt. Ltd.",
-          "clase_riesgo": "Clase III",
-          "referencia": "ME/BRC/025"
-        },
-        {
-          "nombre_comercial": "BG-Pro II",
-          "fabricante": "Swiscare Technology Co., Ltd.",
-          "clase_riesgo": "Clase IVD-ANNEX-II-LIST-B",
-          "referencia": "SG07"
-        },
-        {
-          "nombre_comercial": "Laryngoscope, Lunalite Mark-IV F/O Handle, Size Medium, 29 mm, 2.5V LED, Rechargeable Battery (Included) Satin, Brass",
-          "fabricante": "SAHIROUN (PVT) LTD.",
+          "nombre_comercial": "MAXSENSOR",
+          "fabricante": "BIO PROTECH INC.",
           "clase_riesgo": "Clase I",
-          "referencia": "SHL 59325"
+          "referencia": "MXF55R-30"
         },
         {
-          "nombre_comercial": "Disposable Polyp Snares",
-          "fabricante": "FORESIGHT TECHNOLOGY CO., LTD.",
+          "nombre_comercial": "Docklocs",
+          "fabricante": "MEDEALIS GmbH",
           "clase_riesgo": "Clase IIB",
-          "referencia": "FST-SD-23-180-20-B1"
+          "referencia": "Z-DL-SI07155.H"
+        },
+        {
+          "nombre_comercial": "mediven 550 Arm/arm",
+          "fabricante": "medi SE & Co. KG",
+          "clase_riesgo": "Clase I",
+          "referencia": "A307Y20000"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "408-719"
+        },
+        {
+          "nombre_comercial": "STERNAL CABLE SYSTEM",
+          "fabricante": "Alto Development Corporation",
+          "clase_riesgo": "Clase IIB",
+          "referencia": "400-690"
         }
       ],
       "estado": "verificacion parcial - EUDAMED",
